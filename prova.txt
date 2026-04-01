@@ -1,0 +1,35 @@
+#respostas 
+"vamos responder" 
+1.Explique com suas palavras o que é versionamento de código e qual problema ele resolve no desenvolvimento de software. 
+
+Versionamento de código é criar varias versões diferentes a partir de um codigo, ele ajuda a melhorar e ver alguns tipos de conflitos ou verificação de erros. 
+
+2.Explique a diferença entre Git e GitHub.
+git- ferramenta local de versionamento de codigo.
+git-hub - Platarforma na nuvem que hospeda proguetos do git.
+
+3.Explique a função dos comandos: git add, git commit e git push. Dê um exemplo para cada.
+Git add - adiciona todos os arquivos 
+git commit - salva o arquivo
+git push- envia um repositorio apartir de uma linha existente.
+
+4.O que é uma branch? Por que ela é importante?
+é a linha do tempo. Importante para ver, rever e ajudar a arrumar alguns defeitos.
+
+5.Explique o que é um conflito e como ele pode ser resolvido.
+
+conflito é um commit na branch master e um na main, juntando os dois da um conflito, ele pode ser resolvido com um git revert e o sua hash.
+
+
+6.O que o git status faz? Dê Exemplos.
+Ele mostra os status. Dei o meu primeiro commit, faço esse comando e ele me mostra os status.
+
+7.Quais comandos de configuração inicial do git?
+git config --global user.name "nome do seu usuario"
+git config --global user.email "email do usuario"
+
+8.O que é o arquivo README.md?
+Um arquivo publico do github
+
+9.O que o git log faz?
+Ele mostra a linha do tempo do projeto.
